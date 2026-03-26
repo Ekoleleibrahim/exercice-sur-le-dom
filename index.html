@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    
+
+   <script>
+        var divMain = document.createElement('div');
+        divMain.setAttribute('id', 'divTP2');
+
+        var textNodes = [
+                {
+                    dt: document.createTextNode('Javascript'),
+                    dd: document.createTextNode('Javascript est un langage de programmation des scripts principalement utilisé dans les pages web interactives mais aussi coté serveur.')
+                },
+                {
+                    dt: document.createTextNode('JScript'),
+                    dd: document.createTextNode('JScript est le nom générique de plusieurs implémentations d\'ECMASCRIPT 3 créés par Microsoft.')
+                },
+                {
+                    dt: document.createTextNode('ActionScript'),
+                    dd:document.createTextNode('ActionScript est le langage de programmation utilisé au sein d\'applications clientes (Adobe Flash, Adobe Flex) et serveur (Flash media serveur, JRun, Macromedia Generator).')
+                },
+                {
+                    dt: document.createTextNode('EX4'),
+                    dd: document.createTextNode('ECMASCRIPT for XML (E4X) est une extension XML au langage ECMASCRIPT.')
+                }
+            ]; 
+
+            
+
+        var paragraphe = document.createElement('p'),
+            textParagraphe = document.createTextNode('Langages basés sur ECMASCRIPT :');
+        paragraphe.appendChild(textParagraphe);
+
+        var delimitedList = document.createElement('dl');
+
+        for (var i = 0; i < textNodes.length; i++) {
+            delimitedTerme = document.createElement('dt'),
+            delimitedDefinition = document.createElement('dd');
+
+            delimitedTerme.appendChild(textNodes[i].dt);
+            delimitedDefinition.appendChild(textNodes[i].dd);
+
+            delimitedList.appendChild(delimitedTerme);
+            delimitedList.appendChild(delimitedDefinition);
+        }
+
+        divMain.appendChild(paragraphe);
+        divMain.appendChild(delimitedList);
+
+        document.body.appendChild(divMain);
+
+
+
+
+
+   </script>
+
+</body>
+</html>
